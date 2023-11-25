@@ -12,6 +12,10 @@ Welcome to the DATV-Red wiki!
 }
 ```
 
+### Onboard longmynd controls and information
+![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/a614ec85-2ead-44b5-a3d5-6a4c0b2c0924)
+
+
 
 
 
