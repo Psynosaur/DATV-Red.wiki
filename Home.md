@@ -41,6 +41,8 @@
 
 ### Onboard longmynd controls and information
 * Click signal report and `CTRL+V` paste it in chat
+  * `SigReport: ZS1SCI/PlutoDVB2-0.3-14 - D3.4 - QPSK 4/5 (8.0 dB) - 499 - 10494.773 1.2m offset`
+
 
 ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/a614ec85-2ead-44b5-a3d5-6a4c0b2c0924)
 
