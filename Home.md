@@ -4,7 +4,7 @@
 * Change `config.txt`
 
 ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/c2bb87a7-660a-4ec1-b32b-959eaaace903)
-* Add `gateway_eth = x.x.x.x`
+* Add `gateway_eth = x.x.x.x` with you internet gateway IP
 
 ## FFmpeg settings
 * this is all settings relevant to your setup
