@@ -2,9 +2,11 @@
 
 ## Multicast support for pluto
 * Change `config.txt`
+* This is so that onboard `longmynd` can send to `230.0.0.2:1234`
 
 ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/c2bb87a7-660a-4ec1-b32b-959eaaace903)
 * Add `gateway_eth = x.x.x.x` with you internet gateway IP
+* Then reboot pluto
 
 ## Stats and settings
 * Signal report suffix
