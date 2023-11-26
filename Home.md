@@ -6,6 +6,8 @@ Pluto config settings change `config.txt`
 * Add `gateway_eth = x.x.x.x`
 
 ### FFmpeg settings
+* this is all settings relevant to your setup
+* please change accordingly
 ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/c27a48a7-de28-48c6-9d4d-4f2e5fc74874)
 
 ### linux settings
