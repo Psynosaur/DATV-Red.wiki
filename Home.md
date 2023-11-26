@@ -5,6 +5,7 @@
 * This is so that onboard `longmynd` can send to `230.0.0.2:1234`
 
 ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/c2bb87a7-660a-4ec1-b32b-959eaaace903)
+
 * Add `gateway_eth = x.x.x.x` with you internet gateway IP
 * Then reboot pluto
 
@@ -14,7 +15,7 @@
 * Radio miscellaneous
   * Rx offset
   * Tx offset
- 
+
 ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/5829fd1d-00e2-4075-9ac7-b0b6b6b22075)
 
 ## GSE
