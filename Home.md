@@ -1,5 +1,9 @@
 Welcome to the DATV-Red wiki!
 
+Pluto config settings change `config.txt`
+
+![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/c2bb87a7-660a-4ec1-b32b-959eaaace903)
+* Add `gateway_eth = x.x.x.x`
 
 ### FFmpeg settings
 ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/c27a48a7-de28-48c6-9d4d-4f2e5fc74874)
