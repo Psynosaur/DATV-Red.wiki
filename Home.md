@@ -49,5 +49,9 @@
 
 ![6](https://github.com/Psynosaur/DATV-Red/assets/26934113/6c522560-85c2-4058-ad96-b6d77d967150)
 
+## USB hub used
+![USB_HUB_FRONT](https://github.com/Psynosaur/DATV-Red/assets/26934113/7e954b14-abc3-4a28-b132-d6b69ad7ce0d)
 
+![USB_HUB_BACK_edit](https://github.com/Psynosaur/DATV-Red/assets/26934113/df80838f-1be3-4872-a98b-e6212efcb6cc)
 
+![USB OTG](https://github.com/Psynosaur/DATV-Red/assets/26934113/1d69f966-82d3-44cf-93b5-71abdf2bfa86)
