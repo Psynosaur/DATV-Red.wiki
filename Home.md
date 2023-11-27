@@ -39,8 +39,7 @@
 
 ## Linux specific 
 * run `sudo ./scripts/install.sh` script
-* then run `cd ffmpeg && chmod +x * && cd ..`
-* `node ./npm/node_modules/node-red/red.js --settings ./.node-red/settings.js --userDir ./.node-red/`
+* run `./DATV-Start.sh` 
 * then use `RTMP` or `UDP` under ffmpeg settings `INPUT CHOICE`
 
 ### Onboard longmynd controls and information
