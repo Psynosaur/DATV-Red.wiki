@@ -54,3 +54,17 @@
 ![USB_HUB_BACK_edit](https://i.imgur.com/DkjooOm.png)
 
 ![USB OTG](https://i.imgur.com/LoHR4Yt.png)
+
+
+## Currently in development
+* receiver channels galore
+
+![nine_channels](https://i.imgur.com/vpyZlfz.png)
+
+* is driven by `receivers.json` file
+
+![receivers.json](https://i.imgur.com/p9eu1ij.png)
+
+* Changes are applied by reloading the GUI page with `F5` 
+
+![two_channels](https://i.imgur.com/QIS9pqb.png)
