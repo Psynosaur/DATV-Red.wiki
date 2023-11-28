@@ -67,4 +67,4 @@
 
 * Changes are applied by reloading the GUI page with `F5` 
 
-![two_channels](https://i.imgur.com/QIS9pqb.png)
+![two_channels](https://i.imgur.com/6fM3Wgy.png)
