@@ -59,7 +59,7 @@
 ## Currently in development
 * receiver channels galore
 
-![nine_channels](https://i.imgur.com/vpyZlfz.png)
+![nine_channels](https://i.imgur.com/XeUo4OL.png)
 
 * is driven by `receivers.json` file
 
