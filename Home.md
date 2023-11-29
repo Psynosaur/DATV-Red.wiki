@@ -1,6 +1,10 @@
 # Welcome to the DATV-Red wiki!
 * The `South African German` army knife of all things DATV
 
+## Flashing steps
+* If coming from firmware lower than `0303` please first upgrade to `0303`
+* Then update to this latest beta firmware
+
 ## Multicast support for pluto
 * Change `config.txt`
 * This is so that onboard `longmynd` can send to `230.0.0.2:1234`. 
