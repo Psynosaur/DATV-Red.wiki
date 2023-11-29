@@ -1,5 +1,5 @@
 # Welcome to the DATV-Red wiki!
-* the army knife of all things DATV
+* The `South African German` army knife of all things DATV
 
 ## Multicast support for pluto
 * Change `config.txt`
@@ -8,12 +8,12 @@
 ![1](https://i.imgur.com/pxs6YPC.png)
 
 
-* Add `gateway_eth = x.x.x.x` with you internet gateway IP
+* Add `gateway_eth = x.x.x.x` with your internet gateway IP
 * Then reboot pluto
 
 ## Stats and settings
 * Signal report suffix
-* application paths for Windows and Linux 
+* Application paths for Windows and Linux 
 * Radio miscellaneous
   * Rx offset
   * Tx offset
@@ -27,8 +27,8 @@
 
 
 ## FFmpeg settings
-* this is all settings relevant to your setup
-* please change accordingly
+* This is all settings relevant to your setup
+* Please change accordingly
 
 ![4](https://i.imgur.com/O2urUvi.png)
 
@@ -41,7 +41,7 @@
 ## Linux specific 
 * run `sudo ./scripts/install.sh` script
 * run `./DATV-Start.sh` 
-* then use `RTMP` or `UDP` under ffmpeg settings `INPUT CHOICE`
+* Then use `RTMP` or `UDP` under ffmpeg settings `INPUT CHOICE`
 
 ### Onboard longmynd controls and information
 * Click signal report and `CTRL+V` paste it in chat
@@ -58,11 +58,12 @@
 
 
 ## Currently in development
-* receiver channels galore
+* Receiver channels galore
+* This is a `proof of concept`, we need to be able to drive as many receivers as possible from a particular spectrum 
 
 ![nine_channels](https://i.imgur.com/XeUo4OL.png)
 
-* is driven by `receivers.json` file
+* Is driven by `receivers.json` file
 
 ![receivers.json](https://i.imgur.com/p9eu1ij.png)
 
