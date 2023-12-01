@@ -1,6 +1,37 @@
 # Welcome to the DATV-Red wiki!
 * The `South African German` army knife of all things DATV
 
+## Motivation
+DATV transmissions normally have the following programs open:
+ 1. OBS
+ 2. ~DATV-Easy/FreeStreamCoder/your own scripts (encoder)~
+ 3. ~Operating PlutoSDR via `HTTP`~  
+ 4. ~OpenTuner / Minitioune~
+ 5. ~QuickTune / Chat~
+
+## **Capabilities of DATV-Red**
+  * Encoding of TS data (Tx) 
+  * Tuning of onboard longmynd server, `requires USB hub` refer to [wiki](https://github.com/F5OEO/pluto-ori-ps/wiki#hardware) (Rx)
+    * No further software dependencies
+  * Operation of PlutoSDR RF modulator parameters (Tx)
+  * **DBV-GSE** (Tx & Rx)
+    * You can view eachothers dashboard on tunnel IPs
+    * Anything that can be done on a normal `LAN`...   
+  * (**Windows**) Sends UDP payload to `Minitioune` software control address (Rx)
+    * Tunes Minitiouner radio using `Minitioune` software
+    * OpenTuner support pending
+    * Open a issue and tag it with `enhancement`
+      - Provide **as much detail** of your receivers steering command  
+  * Optional chat (QoL)
+  * Optional SONOFF tasmota support (QoL)
+    * WiFi operation, since `Tx` and toggling power of PA are not things that happen together.
+    * My SONOFF basic is right next to amp, no issues with interference on `2.435GHz`
+  * Cross-platform
+  * **No internet needed** also supports `FFT` from pluto rx port
+    * We should use the onboard rx port of the pluto, work in progress...
+    * Can be **completely** mobile/local if you have a `Raspberry Pi 4` and an `Airspy R2`
+    * Please see Tom ZR6TG's [post](https://www.zr6tg.co.za/2022/06/29/offline-oscar-100-wideband-spectrum-monitor-with-sdr) on setup
+
 ## Flashing steps
 * If coming from firmware lower than `0303` please first upgrade to `0303`
 * Then update to this latest beta firmware
@@ -14,6 +45,8 @@
 
 * Add `gateway_eth = x.x.x.x` with your internet gateway IP
 * Then reboot pluto
+
+
 
 ## Stats and settings
 * Signal report suffix
