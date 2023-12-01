@@ -74,3 +74,5 @@
 * Changes are applied by reloading the GUI page with `F5` 
 
 ![two_channels](https://i.imgur.com/6fM3Wgy.png)
+
+![DB4ZW_Peter](https://i.imgur.com/MOPln2z.png)
