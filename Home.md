@@ -75,4 +75,10 @@
 
 ![two_channels](https://i.imgur.com/6fM3Wgy.png)
 
+* Narrowband transponder spectrum from Pluto RX port
+
+![rx spectrum](https://i.imgur.com/C2ATMaA.png)
+![tuning rx](https://i.imgur.com/IUaElqR.png)
+![Current layout](https://i.imgur.com/ubicI5g.png)
+
 ![DB4ZW_Peter](https://i.imgur.com/MOPln2z.png)
