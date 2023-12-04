@@ -1,5 +1,6 @@
 # Welcome to the DATV-Red wiki!
 * The `South African German` army knife of all things DATV
+* If you ended up here `first` please follow the [readme](https://github.com/Psynosaur/DATV-Red#setup-and-use) and then come back here :)
 
 ## Motivation
 DATV transmissions normally have the following programs open:
