@@ -56,7 +56,7 @@ DATV transmissions normally have the following programs open:
   * Rx offset
   * Tx offset
 
-![2](https://i.imgur.com/nckxClA.png)
+![2](https://i.imgur.com/I5sYGTI.png)
 
 ## GSE
 * Setting for `DVB-GSE` operation
