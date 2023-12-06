@@ -34,7 +34,7 @@ DATV transmissions normally have the following programs open:
     * Please see Tom ZR6TG's [post](https://www.zr6tg.co.za/2022/06/29/offline-oscar-100-wideband-spectrum-monitor-with-sdr) on setup
 
 ## Flashing steps
-* If coming from firmware lower than `0303` please first upgrade to `0303`
+* If coming from firmware lower than `0303` please first upgrade to [`0303`](https://www.f5uii.net/en/patch-plutodvb/)
 * If you're unfamiliar with the procedure please see my [0303 to latest FW flashing walk through video](https://www.youtube.com/watch?v=g8_ktz4kCkY)
 
 ## Multicast support for pluto
