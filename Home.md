@@ -57,6 +57,7 @@ DATV transmissions normally have the following programs open:
   * Tx offset
   * Override pluto TS input IP
   * Calibrate RX channel frequencies
+  * FFT spectrum source
 
 ![2](https://i.imgur.com/I5sYGTI.png)
 
