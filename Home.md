@@ -35,8 +35,7 @@ DATV transmissions normally have the following programs open:
 
 ## Flashing steps
 * If coming from firmware lower than `0303` please first upgrade to `0303`
-* Then update to this latest beta firmware
-* [0303 to latest flashing walk through video](https://www.youtube.com/watch?v=g8_ktz4kCkY)
+* If you're unfamiliar with the procedure please see my [0303 to latest FW flashing walk through video](https://www.youtube.com/watch?v=g8_ktz4kCkY)
 
 ## Multicast support for pluto
 * Change `config.txt`
