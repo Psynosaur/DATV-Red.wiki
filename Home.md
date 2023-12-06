@@ -52,12 +52,13 @@ DATV transmissions normally have the following programs open:
 ## Stats and settings
 * Signal report suffix
 * Application paths for Windows and Linux 
+* FFT spectrum source
 * Radio miscellaneous
   * Rx offset
   * Tx offset
   * Override pluto TS input IP
   * Calibrate RX channel frequencies
-  * FFT spectrum source
+
 
 ![2](https://i.imgur.com/I5sYGTI.png)
 
