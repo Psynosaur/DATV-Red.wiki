@@ -11,7 +11,8 @@ DATV transmissions normally have the following programs open:
  5. ~QuickTune / Chat~
 
 ### FYI
-* This project should act as a reference for building your own dashboard
+* This project should act as a reference for if you would like to build your own dashboard
+  * the focus is adding as much features as possible and `~not to look pretty~`
   * web components are very portable and run almost anywhere
   * I've tried to separate as much things as possible
 
@@ -21,6 +22,8 @@ DATV transmissions normally have the following programs open:
  ![spek](https://i.imgur.com/xGwiUpo.png)
 * `internet_spectrum/spectrum.html`
   * works separately in a browser 
+  * If `DATV-Red` is running it acts as a sperate spectrum for tuning, setting tx etc., 
+    * so you may disable the one in `DATV-Red` if you plan on moving thing around.
   ![old_spek](https://i.imgur.com/vUeIzb2.png)
 
 ## **Capabilities of DATV-Red**
