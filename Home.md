@@ -10,6 +10,19 @@ DATV transmissions normally have the following programs open:
  4. ~OpenTuner / Minitioune~
  5. ~QuickTune / Chat~
 
+### FYI
+* This project should act as a reference for building your own dashboard
+  * web components are very portable and run almost anywhere
+  * I've tried to separate as much things as possible
+
+## Static html files
+* `pluto_spectrum/index.html` can be ran locally by adding you pluto address and callsign to the `URL`
+  * `index.html?url=192.168.1.111&call_sign=ZS1SCI`
+ ![spek](https://i.imgur.com/xGwiUpo.png)
+* `internet_spectrum/spectrum.html`
+  * works separately in a browser 
+  ![old_spek](https://i.imgur.com/vUeIzb2.png)
+
 ## **Capabilities of DATV-Red**
   * Encoding of TS data (Tx) 
   * Tuning of onboard longmynd server, `requires USB hub` refer to [wiki](https://github.com/F5OEO/pluto-ori-ps/wiki#hardware) (Rx)
