@@ -17,14 +17,17 @@ DATV transmissions normally have the following programs open:
   * I've tried to separate as much things as possible
 
 ## Static html files
-* `pluto_spectrum/index.html` can be ran locally by adding you pluto address and callsign to the `URL`
+* `web/pluto_spectrum/index.html` can be ran locally by adding you pluto address and callsign to the `URL`
   * `index.html?url=192.168.1.111&call_sign=ZS1SCI`
  ![spek](https://i.imgur.com/xGwiUpo.png)
-* `internet_spectrum/spectrum.html`
+* `web/internet_spectrum/spectrum.html`
   * works separately in a browser 
   * If `DATV-Red` is running it acts as a sperate spectrum for tuning, setting tx etc., 
     * so you may disable the one in `DATV-Red` if you plan on moving things around.
   ![old_spek](https://i.imgur.com/vUeIzb2.png)
+*  `web/chat.html`
+   * portable chat file
+
 
 ## **Capabilities of DATV-Red**
   * Encoding of TS data (Tx) 
