@@ -23,7 +23,7 @@ DATV transmissions normally have the following programs open:
 * `internet_spectrum/spectrum.html`
   * works separately in a browser 
   * If `DATV-Red` is running it acts as a sperate spectrum for tuning, setting tx etc., 
-    * so you may disable the one in `DATV-Red` if you plan on moving thing around.
+    * so you may disable the one in `DATV-Red` if you plan on moving things around.
   ![old_spek](https://i.imgur.com/vUeIzb2.png)
 
 ## **Capabilities of DATV-Red**
