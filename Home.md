@@ -12,7 +12,7 @@ DATV transmissions normally have the following programs open:
 
 ### FYI
 * This project should act as a reference for if you would like to build your own dashboard
-  * the focus is adding as much features as possible and `~not to look pretty~`
+  * the focus is adding as much features as possible and ~`not to look pretty`~
   * web components are very portable and run almost anywhere
   * I've tried to separate as much things as possible
 
