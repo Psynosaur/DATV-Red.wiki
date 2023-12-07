@@ -16,19 +16,6 @@ DATV transmissions normally have the following programs open:
   * web components are very portable and run almost anywhere
   * I've tried to separate as much things as possible
 
-## Static html files
-* `web/pluto_spectrum/index.html` can be ran locally by adding you pluto address and callsign to the `URL`
-  * `index.html?url=192.168.1.111&call_sign=ZS1SCI`
- ![spek](https://i.imgur.com/xGwiUpo.png)
-* `web/internet_spectrum/spectrum.html`
-  * works separately in a browser 
-  * If `DATV-Red` is running it acts as a sperate spectrum for tuning, setting tx etc., 
-    * so you may disable the one in `DATV-Red` if you plan on moving things around.
-  ![old_spek](https://i.imgur.com/vUeIzb2.png)
-*  `web/chat.html`
-   * portable chat file
-
-
 ## **Capabilities of DATV-Red**
   * Encoding of TS data (Tx) 
   * Tuning of onboard longmynd server, `requires USB hub` refer to [wiki](https://github.com/F5OEO/pluto-ori-ps/wiki#hardware) (Rx)
@@ -117,6 +104,17 @@ DATV transmissions normally have the following programs open:
 
 ![USB OTG](https://i.imgur.com/LoHR4Yt.png)
 
+## Static html files
+* `web/pluto_spectrum/index.html` can be ran locally by adding you pluto address and callsign to the `URL`
+  * `index.html?url=192.168.1.111&call_sign=ZS1SCI`
+ ![spek](https://i.imgur.com/xGwiUpo.png)
+* `web/internet_spectrum/spectrum.html`
+  * works separately in a browser 
+  * If `DATV-Red` is running it acts as a sperate spectrum for tuning, setting tx etc., 
+    * so you may disable the one in `DATV-Red` if you plan on moving things around.
+  ![old_spek](https://i.imgur.com/vUeIzb2.png)
+*  `web/chat.html`
+   * portable chat file
 
 ## Currently in development
 * Receiver channels galore
