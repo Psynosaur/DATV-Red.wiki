@@ -137,4 +137,8 @@ DATV transmissions normally have the following programs open:
 ![tuning rx](https://i.imgur.com/IUaElqR.png)
 ![Current layout](https://i.imgur.com/ubicI5g.png)
 
-![DB4ZW_Peter](https://i.imgur.com/MOPln2z.png)
+* ###  RX spectrum symbol rate slider
+  * ### **DO NO CHANGE THIS WHILST TRANSMITTING !!!**
+  * ### VERY IMPORTANT
+    * ### Always set TX SR again after changing RX SR before transmitting!! 
+![ouch](https://i.imgur.com/ObpLiiU.png)
