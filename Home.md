@@ -36,6 +36,7 @@ DATV transmissions normally have the following programs open:
   * Cross-platform
   * **No internet needed** also supports `FFT` from pluto rx port
     * We should use the onboard rx port of the pluto, work in progress...
+      * `http://127.0.0.1:1880/spektrum`
     * Can be **completely** mobile/local if you have a `Raspberry Pi 4` and an `Airspy R2`
     * Please see Tom ZR6TG's [post](https://www.zr6tg.co.za/2022/06/29/offline-oscar-100-wideband-spectrum-monitor-with-sdr) on setup
 
