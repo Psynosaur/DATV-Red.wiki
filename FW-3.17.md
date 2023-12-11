@@ -14,3 +14,5 @@ Outside of these ranges the center frequency is not correct
 - `4000KS` = `8,000,000` - `64,000,000 Hz` 
 
 We would need to keep these inbounds for usefulness sake
+
+## Max rx tuning range is 2147MHz?
