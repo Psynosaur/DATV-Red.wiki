@@ -16,3 +16,9 @@ Outside of these ranges the center frequency is not correct
 We would need to keep these inbounds for usefulness sake
 
 ## Max rx tuning range is 2147MHz?
+
+## Detecting signal widths... 
+ * 125KS TX
+![125KS](https://i.imgur.com/S7BlU3I.png)
+ * 333KS TX
+![333KS TX](https://i.imgur.com/ZyKZ85O.png)
