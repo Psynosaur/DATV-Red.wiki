@@ -18,8 +18,10 @@ DATV transmissions normally have the following programs open:
 
 ## **Capabilities of DATV-Red**
   * Encoding of TS data (Tx) 
-  * Tuning of onboard longmynd server, `requires USB hub` refer to [wiki](https://github.com/F5OEO/pluto-ori-ps/wiki#hardware) (Rx)
-    * No further software dependencies
+  * Tuning of onboard longmynd server
+    * Requires `USB hub` or `Longmynd mqtt` on local network connected to pluto broker.
+    * Refer to [wiki](https://github.com/F5OEO/pluto-ori-ps/wiki#hardware) (Rx)
+    * Further eliminates software dependencies
   * Operation of PlutoSDR RF modulator parameters (Tx)
   * **DVB-GSE** (Tx & Rx)
     * You can view eachothers dashboard on tunnel IPs
@@ -27,18 +29,17 @@ DATV transmissions normally have the following programs open:
   * (**Windows**) Sends UDP payload to `Minitioune` software control address (Rx)
     * Tunes Minitiouner radio using `Minitioune` software
     * OpenTuner support pending
-    * Open a issue and tag it with `enhancement`
-      - Provide **as much detail** of your receivers steering command  
   * Optional chat (QoL)
   * Optional SONOFF tasmota support (QoL)
-    * WiFi operation, since `Tx` and toggling power of PA are not things that happen together.
-    * My SONOFF basic is right next to amp, no issues with interference on `2.435GHz`
+    * HTML and MQTT support
+      * Switch must be connected to pluto mqtt broker
   * Cross-platform
   * **No internet needed** also supports `FFT` from pluto rx port
-    * We should use the onboard rx port of the pluto, work in progress...
-      * `http://127.0.0.1:1880/spektrum`
-    * Can be **completely** mobile/local if you have a `Raspberry Pi 4` and an `Airspy R2`
-    * Please see Tom ZR6TG's [post](https://www.zr6tg.co.za/2022/06/29/offline-oscar-100-wideband-spectrum-monitor-with-sdr) on setup
+    * Use onboard spectrum from pluto to tune to signals
+      * Enables simple mobile operation of DATV
+    * Supports seperate BATC spectrum sources
+      * Requires that youu have a `Raspberry Pi 4` and an `Airspy R2`
+      * Please see Tom ZR6TG's [post](https://www.zr6tg.co.za/2022/06/29/offline-oscar-100-wideband-spectrum-monitor-with-sdr) on setup
 
 ## Flashing steps
 * If coming from firmware lower than `0303` please first upgrade to [`0303`](https://www.f5uii.net/en/patch-plutodvb/)
