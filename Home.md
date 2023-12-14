@@ -72,6 +72,12 @@ DATV transmissions normally have the following programs open:
    * portable chat file
 
 # DATV Red pages
+  ## Transmission and profiles
+  * Transmission section
+  ![tx](https://i.imgur.com/EJQiLUv.png)
+  * Reception section
+  ![Rx](https://i.imgur.com/wYocWNm.png)
+  
   ## Stats and settings
   * Signal report suffix
   * Application paths for Windows and Linux 
@@ -80,23 +86,31 @@ DATV transmissions normally have the following programs open:
     * Rx offset
     * Tx offset
     * Override pluto TS input IP
-    * Calibrate RX channel frequencies
+    * Calibrate Tx channel frequencies
   
-  
-  ![2](https://i.imgur.com/I5sYGTI.png)
+  ![2](https://i.imgur.com/SPEWfEy.png)
   
   ## GSE
   * Setting for `DVB-GSE` operation
   
-  ![3](https://i.imgur.com/JmxtO7z.png)
+  ![3](https://i.imgur.com/VTCTS0G.png)
   
   
   ## FFmpeg settings
   * This is all settings relevant to your setup
   * Please change accordingly
   
-  ![4](https://i.imgur.com/O2urUvi.png)
+  ![4](https://i.imgur.com/pigegGh.png)
   
+  ## Receiver setup
+  * Receiver channels galore
+  * This is a `proof of concept`, we need to be able to drive as many receivers as possible from a particular spectrum 
+  
+  * Is driven by 
+  ![RX setup](https://i.imgur.com/zsYurzn.png) 
+  
+  ![two_channels](https://i.imgur.com/6fM3Wgy.png)
+
   ## FFmpeg debugging
   * `ffmpeg` command for debugging why it might not work, copy and paste in `project root` to see `ffmpeg` error...
     * the command output in GUI clears when you press `stop` profile button
@@ -123,22 +137,5 @@ DATV transmissions normally have the following programs open:
   
   
   
-  ## Currently in development
-  * Receiver channels galore
-  * This is a `proof of concept`, we need to be able to drive as many receivers as possible from a particular spectrum 
-  
-  ![nine_channels](https://i.imgur.com/XeUo4OL.png)
-  
-  * Is driven by `receivers.json` file
-  
-  ![receivers.json](https://i.imgur.com/p9eu1ij.png)
-  
-  * Changes are applied by reloading the GUI page with `F5` 
-  
-  ![two_channels](https://i.imgur.com/6fM3Wgy.png)
-  
-  * Narrowband transponder spectrum from Pluto RX port
-  
-  ![rx spectrum](https://i.imgur.com/C2ATMaA.png)
-  ![tuning rx](https://i.imgur.com/IUaElqR.png)
-  ![Current layout](https://i.imgur.com/ubicI5g.png)
+
+
