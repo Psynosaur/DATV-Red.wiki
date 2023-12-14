@@ -21,7 +21,7 @@ We would need to keep these inbounds for usefulness sake
 ## Max rx tuning range is 2147MHz?
 * should be fixed please
 
-## Detecting signal widths... 
+## Detecting signal widths... works on any symbol rate
  * 125KS TX
 ![125KS](https://i.imgur.com/S7BlU3I.png)
  * 333KS TX
