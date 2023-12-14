@@ -59,23 +59,20 @@ DATV transmissions normally have the following programs open:
 * Add `gateway_eth = x.x.x.x` with your internet gateway IP
 * Then reboot pluto
 
-## Static html files
-* `web/pluto_spectrum/index.html` can be ran locally by adding you pluto address and callsign to the `URL`
-  * `index.html?url=192.168.1.111&call_sign=ZS1SCI`
- ![spek](https://i.imgur.com/xGwiUpo.png)
-* `web/internet_spectrum/spectrum.html`
-  * works separately in a browser 
-  * If `DATV-Red` is running it acts as a sperate spectrum for tuning, setting tx etc., 
-    * so you may disable the one in `DATV-Red` if you plan on moving things around.
-  ![old_spek](https://i.imgur.com/vUeIzb2.png)
-*  `web/chat.html`
-   * portable chat file
-
 # DATV Red pages
   ## Transmission and profiles
   * Transmission section
-  ![tx](https://i.imgur.com/EJQiLUv.png)
+    * All settings related to encoding and transmitiing a DATV singal
+    * Clicking on signals in the spectrum tunes your setup receivers
+     * Bottom signal is `longmynd`
+     * Top of signal is for setup receivers
+    * Left in modulator settings(radio)
+    * Right is encoder settings(ffmpeg)
+  ![tx](https://i.imgur.com/mpQ4iim.png)
   * Reception section
+    * You can manipulate the spectrum with
+    * Frequency, span, min/max, gain and averaging
+    * Click on signals to tune onboard `longmynd`  
   ![Rx](https://i.imgur.com/wYocWNm.png)
   
   ## Stats and settings
@@ -136,6 +133,16 @@ DATV transmissions normally have the following programs open:
   ![USB OTG](https://i.imgur.com/LoHR4Yt.png)
   
   
-  
+## Static html files
+* `web/pluto_spectrum/index.html` can be ran locally by adding you pluto address and callsign to the `URL`
+  * `index.html?url=192.168.1.111&call_sign=ZS1SCI`
+ ![spek](https://i.imgur.com/xGwiUpo.png)
+* `web/internet_spectrum/spectrum.html`
+  * works separately in a browser 
+  * If `DATV-Red` is running it acts as a sperate spectrum for tuning, setting tx etc., 
+    * so you may disable the one in `DATV-Red` if you plan on moving things around.
+  ![old_spek](https://i.imgur.com/vUeIzb2.png)
+*  `web/chat.html`
+   * portable chat file
 
 
