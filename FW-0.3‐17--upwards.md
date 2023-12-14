@@ -14,8 +14,12 @@ Outside of these ranges the center frequency is not correct
 - `4000KS` = `8,000,000` - `64,000,000 Hz` 
 
 We would need to keep these inbounds for usefulness sake
+* we should tune to minimum span for the sake of keeping FFT quick(DATV-Red does this automatically atm)
+* span min and max should be added 
+* span averaging from mqtt should be fixed 
 
 ## Max rx tuning range is 2147MHz?
+* should be fixed please
 
 ## Detecting signal widths... 
  * 125KS TX
