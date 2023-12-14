@@ -50,6 +50,19 @@ DATV transmissions normally have the following programs open:
 * If coming from firmware lower than `0303` please first upgrade to [`0303`](https://www.f5uii.net/en/patch-plutodvb/)
 * If you're unfamiliar with the procedure please see my [0303 to latest FW flashing walk through video](https://www.youtube.com/watch?v=g8_ktz4kCkY)
 
+## SSH host key checking
+add to .ssh/config the following, my pluto IP is `192.168.1.111`
+```bash
+Host 192.168.1.111
+  HostName 192.168.1.111
+  User root
+  StrictHostKeyChecking no
+```
+* Windows
+  *  `ssh -o UserKnownHostsFile=\\.\NUL 192.168.1.111`
+* Linux 
+  *  `ssh -o UserKnownHostsFile=/dev/null 192.168.1.111`
+
 ## Multicast support for pluto
 * Change `config.txt`
 * This is so that onboard `longmynd` can send to `230.0.0.2:1234`. 
