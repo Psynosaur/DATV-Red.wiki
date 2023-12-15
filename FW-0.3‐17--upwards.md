@@ -15,6 +15,7 @@ Outside of these ranges the center frequency is not correct
 
 We would need to keep these inbounds for usefulness sake
 * we should tune to minimum span for the sake of keeping FFT quick(DATV-Red does this automatically after a 250ms delay)
+  * this only happens when when we go from higher to lower TX SR
 * span min and max should be added 
 * span averaging from mqtt should be fixed 
 
