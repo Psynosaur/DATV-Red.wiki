@@ -141,13 +141,18 @@ Host 192.168.1.111
   
   ![6](https://i.imgur.com/8gP4QSl.png)
   
-  ## USB hub used
+  ## Longmynd reception
+  * USB hub used
+
   ![USB_HUB_FRONT](https://i.imgur.com/5VFqCfv.png)
   
   ![USB_HUB_BACK_edit](https://i.imgur.com/DkjooOm.png)
   
   ![USB OTG](https://i.imgur.com/LoHR4Yt.png)
-  
+  * You can also set up the longmynd on another local pc and have it connect to pluto broker
+  * This way the pluto only has network adapter connected, for remote pluto setups.
+  * So the pluto still controls the minitiouner radio since its connected to its mqtt topic and doesn't mind the different IP address
+  * Please see [F5OEO's wiki entry](https://github.com/F5OEO/pluto-ori-ps/wiki#minitiouner-control-with-longmynd-httpsgithubcomf5oeolongmynd)
   
 ## Static html files
 * `web/pluto_spectrum/index.html` can be ran locally by adding you pluto address and callsign to the `URL`
