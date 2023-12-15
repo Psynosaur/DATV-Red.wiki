@@ -14,8 +14,9 @@ Outside of these ranges the center frequency is not correct
 - `4000KS` = `8,000,000` - `64,000,000 Hz` 
 
 We would need to keep these inbounds for usefulness sake
-* we should tune to minimum span for the sake of keeping FFT quick(DATV-Red does this automatically after a 250ms delay)
-  * this only happens when when we go from higher to lower TX SR
+* we should tune to minimum span for the sake of keeping FFT quick
+  * DATV-Red does this automatically after a 250ms delay
+  * This only happens when when we go from higher to lower TX SR
 * span min and max should be added 
 * span averaging from mqtt should be fixed 
 
