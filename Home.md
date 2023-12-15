@@ -45,11 +45,6 @@ DATV transmissions normally have the following programs open:
 * `3.69p` and `3.79` support `0.3-14`
 * Version `release-v3.9-6-g9ee724b` and up requires the latest firmware.
 
-## Flashing steps
-* Always find the latest firmware [here](https://github.com/Psynosaur/DATV-Red/tree/main/addons/fw)
-* If coming from firmware lower than `0303` please first upgrade to [`0303`](https://www.f5uii.net/en/patch-plutodvb/)
-* If you're unfamiliar with the procedure please see my [0303 to latest FW flashing walk through video](https://www.youtube.com/watch?v=g8_ktz4kCkY)
-
 ## SSH host key checking
 add to .ssh/config the following, my pluto IP is `192.168.1.111`
 ```bash
@@ -62,6 +57,16 @@ Host 192.168.1.111
   *  `ssh -o UserKnownHostsFile=\\.\NUL 192.168.1.111`
 * Linux 
   *  `ssh -o UserKnownHostsFile=/dev/null 192.168.1.111`
+
+## Flashing steps
+* Always find the latest firmware [here](https://github.com/Psynosaur/DATV-Red/tree/main/addons/fw)
+* Use the update script like this 
+```bash
+.\update_firmware.cmd 192.168.1.111 '..\addons\fw\PlutoDVB 0.3-22-gf41e\pluto.frm'
+```
+  ![update](https://i.imgur.com/V3KiXor.png)
+* If coming from firmware lower than `0303` please first upgrade to [`0303`](https://www.f5uii.net/en/patch-plutodvb/)
+* If you're unfamiliar with the procedure please see my [0303 to latest FW flashing walk through video](https://www.youtube.com/watch?v=g8_ktz4kCkY)
 
 ## Multicast support for pluto
 * Change `config.txt`
