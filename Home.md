@@ -170,5 +170,7 @@ Host 192.168.1.111
   ![old_spek](https://i.imgur.com/vUeIzb2.png)
 *  `web/chat.html`
    * portable chat file
+* `web/constel_v2.html` can be ran locally by adding you pluto address and callsign to the `URL`
+  * `constel_v2.html?pluto_url=192.168.1.111&call_sign=ZS1SCI` 
 
-
+  ![constel](https://i.imgur.com/P3iQqKm.png)
