@@ -91,7 +91,7 @@ Host 192.168.1.111
     * You can manipulate the spectrum with
     * Frequency, span, min/max, gain and averaging
     * Click on signals to tune onboard `longmynd`  
-  ![Rx](https://i.imgur.com/wYocWNm.png)
+  ![Rx](https://i.imgur.com/Os62aKZ.png)
   
   ## Stats and settings
   * Signal report suffix
