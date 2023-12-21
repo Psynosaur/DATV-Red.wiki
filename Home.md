@@ -136,27 +136,25 @@ Host 192.168.1.111
   
   ![5](https://i.imgur.com/JtRANM3.png)
   
-  ## Linux specific 
-  * run `sudo ./scripts/install.sh` script
-  * run `./DATV-Start.sh` 
-  * Then use `RTMP` or `UDP` under ffmpeg settings `INPUT CHOICE`
+## Linux specific 
+* run `sudo ./scripts/install.sh` script
+* run `./DATV-Start.sh` 
+* Then use `RTMP` or `UDP` under ffmpeg settings `INPUT CHOICE`
   
-  ## Onboard longmynd controls and analysis information
-  * Click signal report and `CTRL+V` paste it in chat
-  * `SigReport: ZS1SCI/PlutoDVB2-0.3-14 - D3.4 - QPSK 4/5 (8.0 dB) - 499 - 10494.773 1.2m offset`
-  * Set your PC IP address for receiving the multicast TS from `longmynd` whilst enabled
-  * Audio and video buffer delays for decoded signal
-  ![6](https://i.imgur.com/dO79Th4.png)
-  * If singal has pluto sending NTP synced timestamps, we can calculate tx delay
+## Onboard longmynd controls and analysis information
+* Click signal report and `CTRL+V` paste it in chat
+* `SigReport: ZS1SCI/PlutoDVB2-0.3-14 - D3.4 - QPSK 4/5 (8.0 dB) - 499 - 10494.773 1.2m offset`
+* Set your PC IP address for receiving the multicast TS from `longmynd` whilst enabled
+* Audio and video buffer delays for decoded signal
+![6](https://i.imgur.com/dO79Th4.png)
+* If singal has pluto sending NTP synced timestamps, we can calculate tx delay
 
-    ![TS analysis](https://i.imgur.com/Ghxq23W.png)
-
-    * We can do this by running this script
-      ```powershell
-      .\set_NTP_pluto.cmd 192.168.1.111 192.168.1.127
-      ```
-      ![GPS NTP](https://i.imgur.com/XApTMvl.png)
-    
+  ![TS analysis](https://i.imgur.com/Ghxq23W.png)
+  * We can do this by running this script
+  ```powershell
+  .\set_NTP_pluto.cmd 192.168.1.111 192.168.1.127
+  ```
+  ![GPS NTP](https://i.imgur.com/XApTMvl.png)
 
   ## Software client
   * You can also set up the longmynd on another local pc and have it connect to pluto broker
@@ -164,7 +162,7 @@ Host 192.168.1.111
   * So the pluto still controls the minitiouner radio since its connected to its mqtt topic and doesn't mind the different IP address
   * Please see [F5OEO's wiki entry](https://github.com/F5OEO/pluto-ori-ps/wiki#minitiouner-control-with-longmynd-httpsgithubcomf5oeolongmynd)
   
-  ###  Hardware
+  ### Hardware
   * USB hub used
 
   ![USB_HUB_FRONT](https://i.imgur.com/5VFqCfv.png)
