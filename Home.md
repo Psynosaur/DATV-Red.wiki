@@ -1,6 +1,6 @@
 # Welcome to the DATV-Red wiki!
 * The `South African German` army knife of all things DATV
-* If you ended up here `first` please follow the [readme](https://github.com/Psynosaur/DATV-Red#setup-and-use) and then come back here :)
+* If you ended up here `first` please follow the [readme](https://github.com/Psynosaur/DATV-Red#setup-and-use) and then come back here.
 
 ## Motivation
 DATV transmissions normally have the following programs open:
@@ -28,6 +28,7 @@ DATV transmissions normally have the following programs open:
     * Anything that can be done on a normal `LAN`...   
   * (**Windows**) Sends UDP payload to `Minitioune` software control address (Rx)
     * Tunes Minitiouner radio using `Minitioune` software
+    * Tunes `WinterHill` too
     * OpenTuner support pending
   * Optional chat (QoL)
   * Optional SONOFF tasmota support (QoL)
@@ -118,7 +119,7 @@ Host 192.168.1.111
   * This is all settings relevant to your setup
   * Please change accordingly
   
-  ![4](https://i.imgur.com/pigegGh.png)
+  ![4](https://i.imgur.com/WwYvYaT.png)
   
   ## Receiver setup
   * Receiver channels galore
@@ -140,13 +141,30 @@ Host 192.168.1.111
   * run `./DATV-Start.sh` 
   * Then use `RTMP` or `UDP` under ffmpeg settings `INPUT CHOICE`
   
-  ### Onboard longmynd controls and information
+  ## Onboard longmynd controls and analysis information
   * Click signal report and `CTRL+V` paste it in chat
-    * `SigReport: ZS1SCI/PlutoDVB2-0.3-14 - D3.4 - QPSK 4/5 (8.0 dB) - 499 - 10494.773 1.2m offset`
+  * `SigReport: ZS1SCI/PlutoDVB2-0.3-14 - D3.4 - QPSK 4/5 (8.0 dB) - 499 - 10494.773 1.2m offset`
+  * Set your PC IP address for receiving the multicast TS from `longmynd` whilst enabled
+  * Audio and video buffer delays for decoded signal
+  ![6](https://i.imgur.com/dO79Th4.png)
+  * If singal has pluto sending NTP synced timestamps, we can calculate tx delay
+
+    ![TS analysis](https://i.imgur.com/Ghxq23W.png)
+
+    * We can do this by running this script
+      ```powershell
+      .\set_NTP_pluto.cmd 192.168.1.111 192.168.1.127
+      ```
+      ![GPS NTP](https://i.imgur.com/XApTMvl.png)
+    
+
+  ## Software client
+  * You can also set up the longmynd on another local pc and have it connect to pluto broker
+  * This way the pluto only has network adapter connected, for remote pluto setups.
+  * So the pluto still controls the minitiouner radio since its connected to its mqtt topic and doesn't mind the different IP address
+  * Please see [F5OEO's wiki entry](https://github.com/F5OEO/pluto-ori-ps/wiki#minitiouner-control-with-longmynd-httpsgithubcomf5oeolongmynd)
   
-  ![6](https://i.imgur.com/8gP4QSl.png)
-  
-  ## Longmynd reception
+  ###  Hardware
   * USB hub used
 
   ![USB_HUB_FRONT](https://i.imgur.com/5VFqCfv.png)
@@ -154,10 +172,7 @@ Host 192.168.1.111
   ![USB_HUB_BACK_edit](https://i.imgur.com/DkjooOm.png)
   
   ![USB OTG](https://i.imgur.com/LoHR4Yt.png)
-  * You can also set up the longmynd on another local pc and have it connect to pluto broker
-  * This way the pluto only has network adapter connected, for remote pluto setups.
-  * So the pluto still controls the minitiouner radio since its connected to its mqtt topic and doesn't mind the different IP address
-  * Please see [F5OEO's wiki entry](https://github.com/F5OEO/pluto-ori-ps/wiki#minitiouner-control-with-longmynd-httpsgithubcomf5oeolongmynd)
+  
   
 ## Static html files
 * `web/pluto_spectrum/index.html` can be ran locally by adding you pluto address and callsign to the `URL`
@@ -170,7 +185,13 @@ Host 192.168.1.111
   ![old_spek](https://i.imgur.com/vUeIzb2.png)
 *  `web/chat.html`
    * portable chat file
+
 * `web/constel_v2.html` can be ran locally by adding you pluto address and callsign to the `URL`
   * `constel_v2.html?pluto_url=192.168.1.111&call_sign=ZS1SCI` 
 
   ![constel](https://i.imgur.com/P3iQqKm.png)
+
+* `web/constel/constel_v3.html?pluto_url=192.168.1.111&call_sign=ZS1SCI`
+  * somethings work better when built from scratch
+
+  ![Constellation v3](https://i.imgur.com/t5Or2b0l.png)
