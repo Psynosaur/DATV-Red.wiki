@@ -42,6 +42,8 @@ DATV transmissions normally have the following programs open:
       * Requires that youu have a `Raspberry Pi 4` and an `Airspy R2`
       * Please see Tom ZR6TG's [post](https://www.zr6tg.co.za/2022/06/29/offline-oscar-100-wideband-spectrum-monitor-with-sdr) on setup
 
+  ![Flow chart](https://i.imgur.com/dP9fo0x.png)
+
 ## Firmware support for versions of DATV-Red
 * `3.69p` and `3.79` support `0.3-14`
 * Version `release-v3.9-6-g9ee724b` and up requires the latest firmware.
