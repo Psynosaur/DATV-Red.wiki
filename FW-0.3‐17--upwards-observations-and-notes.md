@@ -22,9 +22,10 @@ We would need to keep these inbounds for usefulness sake
 
 ## Max rx tuning range is 2147MHz?
 * should be fixed please
+```powershell
+cd "c:\program files\mosquitto\" && .\mosquitto_pub.exe -t cmd/pluto/ZS1SCI/rx/webfft/frequency -m 2745000000 -h 192.168.1.111
+```
+* this is artificially stopped at 2.1475GHz
 
 ## Detecting signal widths... works on any symbol rate
- * 125KS TX
-![125KS](https://i.imgur.com/S7BlU3I.png)
- * 333KS TX
-![333KS TX](https://i.imgur.com/ZyKZ85O.png)
+* Add threshold indicator
