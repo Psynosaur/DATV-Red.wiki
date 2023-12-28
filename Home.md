@@ -162,7 +162,7 @@ Host 192.168.1.111
   * You can also set up the longmynd on another local pc and have it connect to pluto broker
   * This way the pluto only has network adapter connected, for remote pluto setups.
   * So the pluto still controls the minitiouner radio since its connected to its mqtt topic and doesn't mind the different IP address
-  * Please see [F5OEO's wiki entry](https://github.com/F5OEO/pluto-ori-ps/wiki#minitiouner-control-with-longmynd-httpsgithubcomf5oeolongmynd)
+  * Please see [mqtt longmynd repo](https://github.com/Psynosaur/longmynd)
   
   ### Hardware
   * USB hub used
