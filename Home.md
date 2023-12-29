@@ -65,7 +65,7 @@ Host 192.168.1.111
 * Always find the latest firmware [here](https://github.com/Psynosaur/DATV-Red/tree/main/addons/fw)
 * Use the update script like this 
 ```bash
-.\update_firmware.cmd 192.168.1.111 '..\addons\fw\PlutoDVB 0.3-22-gf41e\pluto.frm'
+.\scripts\update_firmware.cmd 192.168.1.111 '..\addons\fw\PlutoDVB 0.3-22-gf41e\pluto.frm'
 ```
   ![update](https://i.imgur.com/V3KiXor.png)
 * If coming from firmware lower than `0303` please first upgrade to [`0303`](https://www.f5uii.net/en/patch-plutodvb/)
