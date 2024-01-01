@@ -85,7 +85,7 @@ Host 192.168.1.111
 # DATV Red pages
   ## Transmission and profiles
   * Transmission section
-    * All settings related to encoding and transmitiing a DATV singal
+    * All settings related to encoding and transmitting a DATV signal
     * Clicking on signals in the spectrum tunes your setup receivers
      * Bottom signal is `longmynd`
      * Top of signal is for setup receivers
@@ -135,13 +135,13 @@ Host 192.168.1.111
   
   ![two_channels](https://i.imgur.com/6fM3Wgy.png)
 
-  ## FFmpeg debugging
-  * `ffmpeg` command for debugging why it might not work, copy and paste in `project root` to see `ffmpeg` error...
-    * the command output in GUI clears when you press `stop` profile button
+# FFmpeg debugging
+* `ffmpeg` command for debugging why it might not work, copy and paste in `project root` to see `ffmpeg` error...
+* the command output in GUI clears when you press `stop` profile button
+ 
+![5](https://i.imgur.com/JtRANM3.png)
   
-  ![5](https://i.imgur.com/JtRANM3.png)
-  
-## Linux specific 
+# Linux specific 
 * run `sudo ./scripts/install.sh` script
 * run `./DATV-Start.sh` 
 * Then use `RTMP` or `UDP` under ffmpeg settings `INPUT CHOICE`
