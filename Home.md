@@ -97,7 +97,8 @@ Host 192.168.1.111
     * Frequency, span, min/max, gain and averaging
     * Click on signals to tune onboard `longmynd`  
     * Set the Host IP for receiving TS stream from `230.0.0.2:1234`
-  ![Rx](https://i.imgur.com/XHoxmDH.png)
+  ![Rx](https://i.imgur.com/SiXXyjZ.png)
+  
   
   ## Stats and settings
   * Signal report suffix
