@@ -2,7 +2,7 @@
 * The South African army knife of all things DATV
 * If you ended up here `first` please follow the [readme](https://github.com/Psynosaur/DATV-Red#setup-and-use) and then come back here.
 
-## Motivation
+# Motivation
 DATV transmissions normally have the following programs open:
  1. OBS
  2. ~DATV-Easy/FreeStreamCoder/your own scripts (encoder)~
@@ -10,13 +10,14 @@ DATV transmissions normally have the following programs open:
  4. ~OpenTuner / Minitioune~
  5. ~QuickTune / Chat~
 
-### FYI
+# FYI
 * This project should act as a reference for if you would like to build your own dashboard
   * the focus is adding as much features as possible and ~`not to look pretty`~
   * web components are very portable and run almost anywhere
   * I've tried to separate as much things as possible
 
-## **Capabilities of DATV-Red**
+
+# **Capabilities of DATV-Red**
   * Encoding of TS data (Tx) 
   * Tuning of onboard longmynd server
     * Requires `USB hub` or `Longmynd mqtt` on local network connected to pluto broker.
@@ -45,10 +46,6 @@ DATV transmissions normally have the following programs open:
 # DATV-Red visual flow chart
   ![Flow chart](https://i.imgur.com/SSPU4cL.png)
 
-# Firmware support for versions of DATV-Red
-* `3.69p` and `3.79` support `0.3-14`
-* Version `release-v3.9-6-g9ee724b` and up requires the latest firmware.
-
 # SSH host key checking
 add to .ssh/config the following, my pluto IP is `192.168.1.111`
 ```bash
@@ -62,7 +59,11 @@ Host 192.168.1.111
 * Linux 
   *  `ssh -o UserKnownHostsFile=/dev/null 192.168.1.111`
 
-# Flashing steps
+# Firmware version and DATV-Red
+* There is **`NO`** support for older versions of firmware or DATV-Red, **`please do not expect support`**.
+* The latest release will correlate with the latest FW from F5OEO.
+
+## Flashing steps
 * Always find the latest firmware [here](https://github.com/Psynosaur/DATV-Red/tree/main/addons/fw)
 * Use the update script like this 
 ```bash
@@ -95,6 +96,7 @@ Host 192.168.1.111
     * You can manipulate the spectrum with
     * Frequency, span, min/max, gain and averaging
     * Click on signals to tune onboard `longmynd`  
+    * Set the Host IP for receiving TS stream from `230.0.0.2:1234`
   ![Rx](https://i.imgur.com/XHoxmDH.png)
   
   ## Stats and settings
