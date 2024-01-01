@@ -20,7 +20,7 @@ DATV transmissions normally have the following programs open:
   * Encoding of TS data (Tx) 
   * Tuning of onboard longmynd server
     * Requires `USB hub` or `Longmynd mqtt` on local network connected to pluto broker.
-    * Refer to [wiki](https://github.com/F5OEO/pluto-ori-ps/wiki#hardware) (Rx)
+    * Refer to [wiki](https://github.com/Psynosaur/DATV-Red/wiki#onboard-longmynd-controls-and-analysis-information) (Rx) 
     * Further eliminates software dependencies
   * Operation of PlutoSDR RF modulator parameters (Tx)
   * **DVB-GSE** (Tx & Rx)
@@ -42,13 +42,14 @@ DATV transmissions normally have the following programs open:
       * Requires that youu have a `Raspberry Pi 4` and an `Airspy R2`
       * Please see Tom ZR6TG's [post](https://www.zr6tg.co.za/2022/06/29/offline-oscar-100-wideband-spectrum-monitor-with-sdr) on setup
 
+# DATV-Red visual flow chart
   ![Flow chart](https://i.imgur.com/SSPU4cL.png)
 
-## Firmware support for versions of DATV-Red
+# Firmware support for versions of DATV-Red
 * `3.69p` and `3.79` support `0.3-14`
 * Version `release-v3.9-6-g9ee724b` and up requires the latest firmware.
 
-## SSH host key checking
+# SSH host key checking
 add to .ssh/config the following, my pluto IP is `192.168.1.111`
 ```bash
 Host 192.168.1.111
@@ -143,13 +144,13 @@ Host 192.168.1.111
 * run `./DATV-Start.sh` 
 * Then use `RTMP` or `UDP` under ffmpeg settings `INPUT CHOICE`
   
-## Onboard longmynd controls and analysis information
-* Click signal report and `CTRL+V` paste it in chat
-* `SigReport: ZS1SCI/PlutoDVB2-0.3-14 - D3.4 - QPSK 4/5 (8.0 dB) - 499 - 10494.773 1.2m offset`
-* Set your PC IP address for receiving the multicast TS from `longmynd` whilst enabled
-* Audio and video buffer delays for decoded signal
-![6](https://i.imgur.com/dO79Th4.png)
-* If singal has pluto sending NTP synced timestamps, we can calculate tx delay
+# Onboard longmynd controls and analysis information
+  * Click signal report and `CTRL+V` paste it in chat
+  * `SigReport: ZS1SCI/PlutoDVB2-0.3-14 - D3.4 - QPSK 4/5 (8.0 dB) - 499 - 10494.773 1.2m offset`
+  * Set your PC IP address for receiving the multicast TS from `longmynd` whilst enabled
+  * Audio and video buffer delays for decoded signal
+    ![6](https://i.imgur.com/dO79Th4.png)
+  * If singal has pluto sending NTP synced timestamps, we can calculate tx delay
 
   ![TS analysis](https://i.imgur.com/Ghxq23W.png)
   * We can do this by running this script
@@ -164,7 +165,7 @@ Host 192.168.1.111
   * So the pluto still controls the minitiouner radio since its connected to its mqtt topic and doesn't mind the different IP address
   * Please see [mqtt longmynd repo](https://github.com/Psynosaur/longmynd)
   
-  ### Hardware
+  ## Hardware
   * USB hub used
 
   ![USB_HUB_FRONT](https://i.imgur.com/5VFqCfv.png)
