@@ -175,7 +175,7 @@ Host 192.168.1.111
   ![USB OTG](https://i.imgur.com/LoHR4Yt.png)
   
   
-## Static html files
+# Static html files
 * `web/pluto_spectrum/index.html` can be ran locally by adding you pluto address and callsign to the `URL`
   * `index.html?url=192.168.1.111&call_sign=ZS1SCI`
  ![spek](https://i.imgur.com/xGwiUpo.png)
