@@ -62,7 +62,7 @@ Host 192.168.1.111
 * Linux 
   *  `ssh -o UserKnownHostsFile=/dev/null 192.168.1.111`
 
-## Flashing steps
+# Flashing steps
 * Always find the latest firmware [here](https://github.com/Psynosaur/DATV-Red/tree/main/addons/fw)
 * Use the update script like this 
 ```bash
@@ -72,7 +72,7 @@ Host 192.168.1.111
 * If coming from firmware lower than `0303` please first upgrade to [`0303`](https://www.f5uii.net/en/patch-plutodvb/)
 * If you're unfamiliar with the procedure please see my [0303 to latest FW flashing walk through video](https://www.youtube.com/watch?v=g8_ktz4kCkY)
 
-## Multicast support for pluto
+# Multicast support for pluto
 * Change `config.txt`
 * This is so that onboard `longmynd` can send to `230.0.0.2:1234`. 
 
