@@ -14,18 +14,7 @@ Outside of these ranges the center frequency is not correct
 - `4000KS` = `8,000,000` - `64,000,000 Hz` 
 
 We would need to keep these inbounds for usefulness sake
+
 * we should tune to minimum span for the sake of keeping FFT quick
   * DATV-Red does this automatically after a 250ms delay
   * This only happens when when we go from higher to lower TX SR
-* span min and max should be added 
-* span averaging from mqtt should be fixed 
-
-## Max rx tuning range is 2147MHz?
-* should be fixed please
-```powershell
-cd "c:\program files\mosquitto\" && .\mosquitto_pub.exe -t cmd/pluto/ZS1SCI/rx/webfft/frequency -m 2745000000 -h 192.168.1.111
-```
-* this is artificially stopped at 2.1475GHz
-
-## Detecting signal widths... works on any symbol rate
-* Add threshold indicator
