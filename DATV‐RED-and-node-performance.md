@@ -14,5 +14,5 @@ With everything enabled, VVC is most resource intensive encoder and all GUI pane
 ![Results](https://i.imgur.com/BqZ3fQ1.png)
 
 ## Conclusion
-It is not necessary to write a conclusion, the evidence speaks for itself.
+
 DATV-RED should run just fine on old hardware from 5+ years ago
