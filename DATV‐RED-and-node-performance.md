@@ -1,9 +1,10 @@
 This is a performance analysis done on DATV-RED running `Node v20 LTS`.
 
-With everything enabled, VVC is most resource intensive encoder and all GUI panels are enabled with the 3 web socket connections
+With everything enabled, VVC is most resource intensive encoder and all GUI panels are enabled with 4 web socket connections namely:
 1. Pluto spectrum => port `9001`
 2. Constellation => port `9001`
 3. Node-red => port `9001`
+4. BATC spectrum => `wss://eshail.batc.org.uk/wb/fft`
 
 ### Test bench
 ![Performance analysis](https://i.imgur.com/v0axKsa.png)
