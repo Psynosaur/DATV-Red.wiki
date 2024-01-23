@@ -12,4 +12,4 @@ With everything enabled, VVC is most resource intensive encoder and all GUI pane
 ![PiChart](https://i.imgur.com/kRVsXbI.png)![Table](https://i.imgur.com/FP6axOW.png)
 ![Results](https://i.imgur.com/BqZ3fQ1.png)
 
-# I do not believe it necessary to write a conclusion, the evidence speaks for itself.
+## It is not necessary to write a conclusion, the evidence speaks for itself.
