@@ -10,7 +10,7 @@ With everything enabled, VVC is most resource intensive encoder and all GUI pane
 ![Performance analysis](https://i.imgur.com/v0axKsa.png)
 
 ### Results
-![PiChart](https://i.imgur.com/kRVsXbI.png)![Table](https://i.imgur.com/FP6axOW.png)
+![PiChart](https://i.imgur.com/kRVsXbI.png)![Table](https://i.imgur.com/s3ojOhN.png)
 ![Results](https://i.imgur.com/BqZ3fQ1.png)
 
 ## Conclusion
