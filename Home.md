@@ -1,21 +1,20 @@
 # Welcome to the DATV-Red wiki!
-* The South African army knife of all things DATV
-* If you ended up here `first` please follow the [readme](https://github.com/Psynosaur/DATV-Red#setup-and-use) and then come back here.
+* The South African German army knife of all things DATV
+
+This project was build out of curiosity and brute force will :)
+
+## If there is a problem 
+Please raise an [issue](https://github.com/Psynosaur/DATV-Red/issues/new/choose) and include a copy of `device.json` and `settings.json` from the settings directory in the project.
 
 # Motivation
 DATV transmissions normally have the following programs open:
- 1. OBS
- 2. ~DATV-Easy/FreeStreamCoder/your own scripts (encoder)~
- 3. ~Operating PlutoSDR via `HTTP`~  
- 4. ~OpenTuner / Minitioune~
- 5. ~QuickTune / Chat~
+ 1. OBS(Presentation layer)
+ 2. DATV-Easy/FreeStreamCoder/your own scripts (encoder)
+ 3. Browser page for PlutoSDR 
+ 4. OpenTuner / Minitioune 
+ 5. QuickTune / Chat
 
-# FYI
-* This project should act as a reference for if you would like to build your own dashboard
-  * the focus is adding as much features as possible and ~`not to look pretty`~
-  * web components are very portable and run almost anywhere
-  * I've tried to separate as much things as possible
-
+DATV-RED tries to combine most of these functionalities into one interface.
 
 # **Capabilities of DATV-Red**
   * Encoding of TS data (Tx) 
@@ -25,8 +24,8 @@ DATV transmissions normally have the following programs open:
     * Further eliminates software dependencies
   * Operation of PlutoSDR RF modulator parameters (Tx)
   * **DVB-GSE** (Tx & Rx)
-    * You can view eachothers dashboard on tunnel IPs
-    * Anything that can be done on a normal `LAN`...   
+    * You can view each others dashboard on tunnel IPs
+    * AV1 QSO's using SRT 
   * (**Windows**) Sends UDP payload to `Minitioune` software control address (Rx)
     * Tunes Minitiouner radio using `Minitioune` software
     * Tunes `WinterHill` too
@@ -39,8 +38,8 @@ DATV transmissions normally have the following programs open:
   * **No internet needed** also supports `FFT` from pluto rx port
     * Use onboard spectrum from pluto to tune to signals
       * Enables simple mobile operation of DATV
-    * Supports seperate BATC spectrum sources
-      * Requires that youu have a `Raspberry Pi 4` and an `Airspy R2`
+    * Supports separate BATC spectrum sources
+      * Requires that you have a `Raspberry Pi 4` and an `Airspy R2`
       * Please see Tom ZR6TG's [post](https://www.zr6tg.co.za/2022/06/29/offline-oscar-100-wideband-spectrum-monitor-with-sdr) on setup
 
 # DATV-Red visual flow chart
