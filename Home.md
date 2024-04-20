@@ -59,12 +59,12 @@ Host 192.168.1.111
   *  `ssh -o UserKnownHostsFile=/dev/null 192.168.1.111`
 
 ## Flashing steps
-* Always find the latest firmware [here](https://github.com/Psynosaur/DATV-Red/tree/main/addons/fw)
-* Use the update script like this 
+* Always find the latest firmware [here](https://github.com/F5OEO/plutosdr-fw/releases)
+* Use the update script like this using pluto `IP Address` and `path` to FW file
 ```bash
-.\scripts\update_firmware.cmd 192.168.1.111 '..\addons\fw\PlutoDVB 0.3-22-gf41e\pluto.frm'
+.\scripts\update_firmware.cmd 192.168.1.111 '.\pluto.frm'
 ```
-  ![update](https://i.imgur.com/V3KiXor.png)
+  ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/0960ad3c-c1c7-4c77-a504-09f89a4e4e25)
 * If coming from firmware lower than `0303` please first upgrade to [`0303`](https://www.f5uii.net/en/patch-plutodvb/)
 * If you're unfamiliar with the procedure please see my [0303 to latest FW flashing walk through video](https://www.youtube.com/watch?v=g8_ktz4kCkY)
 
