@@ -16,6 +16,8 @@ DATV transmissions normally have the following programs open:
 
 DATV-RED tries to combine most of these functionalities into one interface.
 
+![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/3b5cfbf0-fee6-411f-8702-98e6d7612532)
+
 # **Capabilities of DATV-Red**
   * Encoding of TS data (Tx) 
   * Tuning of onboard longmynd server
@@ -44,6 +46,11 @@ DATV-RED tries to combine most of these functionalities into one interface.
 
 # DATV-Red visual flow chart
   ![Flow chart](https://i.imgur.com/SSPU4cL.png)
+
+# First steps
+  * Calibrate the rx table, so that if you click on the spectrum bars it has the right frequencies in modulator channel dropdown
+  * ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/094dde79-4910-43cc-8a22-fce293a8f995)
+  * It take about three seconds, stepping through all known frequencies 
 
 # SSH host key checking
 add to .ssh/config the following, my pluto IP is `192.168.1.111`
