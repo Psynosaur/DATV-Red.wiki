@@ -58,10 +58,6 @@ Host 192.168.1.111
 * Linux 
   *  `ssh -o UserKnownHostsFile=/dev/null 192.168.1.111`
 
-# Firmware version and DATV-Red
-* There is **`NO`** support for older versions of firmware or DATV-Red, **`please do not expect support`**.
-* The latest release will correlate with the latest FW from F5OEO.
-
 ## Flashing steps
 * Always find the latest firmware [here](https://github.com/Psynosaur/DATV-Red/tree/main/addons/fw)
 * Use the update script like this 
