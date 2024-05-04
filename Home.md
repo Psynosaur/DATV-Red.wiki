@@ -130,6 +130,8 @@ Host 192.168.1.111
   
   ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/c4fae212-4064-431c-a2a8-7d471bc386a0)
   
+  ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/3847d149-80e2-4641-bac3-dd200d837712)
+
   ## Receiver setup
   * Receiver channels galore
   * This is a `proof of concept`, we need to be able to drive as many receivers as possible from a particular spectrum 
