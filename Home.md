@@ -123,11 +123,12 @@ Host 192.168.1.111
   ![3](https://i.imgur.com/VTCTS0G.png)
   
   
-  ## FFmpeg settings
+  ## Encoder advanced v4
   * This is all settings relevant to your setup
   * Please change accordingly
+  * Codec options are available in the terminal with the `Encoder options` button
   
-  ![4](https://i.imgur.com/WwYvYaT.png)
+  ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/c4fae212-4064-431c-a2a8-7d471bc386a0)
   
   ## Receiver setup
   * Receiver channels galore
