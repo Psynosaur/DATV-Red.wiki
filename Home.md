@@ -89,17 +89,22 @@ Host 192.168.1.111
   * Transmission section
     * All settings related to encoding and transmitting a DATV signal
     * Clicking on signals in the spectrum tunes your setup receivers
-     * Bottom signal is `longmynd`
-     * Top of signal is for setup receivers
+     * Bottom signal is `longmynd` (marked with RX)
+     * Top of signals is for setup receivers (marked with CH1)
     * Left in modulator settings(radio)
     * Right is encoder settings(ffmpeg)
-  ![tx](https://i.imgur.com/mpQ4iim.png)
+  ![tx](https://i.imgur.com/BKYic9Z.png)
   * Reception section
+    * Signal reports
+    * Chat window
+    * View constellation of received signal
+  ![Rx](https://i.imgur.com/it98QX1.png)
+  * Local spectrum
     * You can manipulate the spectrum with
     * Frequency, span, min/max, gain and averaging
     * Click on signals to tune onboard `longmynd`  
     * Set the Host IP for receiving TS stream from `230.0.0.2:1234`
-  ![Rx](https://i.imgur.com/SiXXyjZ.png)
+  ![spectrum](https://i.imgur.com/1M93GQ7.png)
   
   
   ## Stats and settings
