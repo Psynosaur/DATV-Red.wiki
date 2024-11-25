@@ -151,6 +151,10 @@ Host 192.168.1.111
 
   ## Transport Stream analysis 
   ![ts](https://i.imgur.com/CPbuDj5.png)
+  
+  ## Dependencies
+  * Software used with DATV-Red
+  ![Dep](https://i.imgur.com/q2fQuDv.png)
 
 # FFmpeg debugging
 * `ffmpeg` command for debugging why it might not work, copy and paste in `project root` to see `ffmpeg` error...
