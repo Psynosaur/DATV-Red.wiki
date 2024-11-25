@@ -130,7 +130,7 @@ Host 192.168.1.111
   ## Encoder advanced v4
   * This is all settings relevant to your setup
   * Please change accordingly  
-  ![image](https://i.imgur.com/x7BgXXm.png)
+  ![encoders](https://i.imgur.com/3jdjRgw.png)
 
   * Codec options are available in the terminal with the `Encoder options` button
   ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/3847d149-80e2-4641-bac3-dd200d837712)
