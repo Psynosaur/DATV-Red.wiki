@@ -124,10 +124,11 @@ Host 192.168.1.111
   ## GSE
   * Setting for `DVB-GSE` operation
   
-  ![3](https://i.imgur.com/VTCTS0G.png)
+  ![GSE](https://i.imgur.com/eivffgN.png)
   
   
   ## Encoder advanced v4
+  * Find Devices button **only works on Windows**
   * This is all settings relevant to your setup
   * Please change accordingly  
   ![encoders](https://i.imgur.com/3jdjRgw.png)
@@ -135,14 +136,21 @@ Host 192.168.1.111
   * Codec options are available in the terminal with the `Encoder options` button
   ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/3847d149-80e2-4641-bac3-dd200d837712)
 
+  ## UI-Controls
+  * Allowed control of UI elements, so that you can set it up for your needs
+  ![UI](https://i.imgur.com/z82qoqd.png)
+
   ## Receiver setup
   * Receiver channels galore
   * This is a `proof of concept`, we need to be able to drive as many receivers as possible from a particular spectrum 
   
-  * Is driven by 
-  ![RX setup](https://i.imgur.com/zsYurzn.png) 
+  * It is driven by clicking on the BATC spectrum
+  ![RX setup](https://i.imgur.com/ytZoA7g.png) 
   
   ![two_channels](https://i.imgur.com/6fM3Wgy.png)
+
+  ## Transport Stream analysis 
+  ![ts](https://i.imgur.com/CPbuDj5.png)
 
 # FFmpeg debugging
 * `ffmpeg` command for debugging why it might not work, copy and paste in `project root` to see `ffmpeg` error...
