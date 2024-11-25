@@ -107,20 +107,19 @@ Host 192.168.1.111
   ![spectrum](https://i.imgur.com/1M93GQ7.png)
   
   
-  ## Stats and settings
+  ## Paths and radio settings
   * Signal report suffix
   * Application paths for Windows and Linux 
   * Hosting URL(`http://zs1sci.com:1880/ui`)
     * Please port forward pluto IP address's `9001` and `7681` to this domain(`http://zs1sci.com:1880/ui`) on your network
     * Our remote browser instance(`http://zs1sci.com:1880/ui`) must be able to get the MQTT(9001) and FFT(7681) from pluto at this domain
-  * FFT spectrum source
   * Radio miscellaneous
     * Rx offset
     * Tx offset
     * Override pluto TS input IP
     * Calibrate Tx channel frequencies
   
-  ![2](https://i.imgur.com/S6yppd8.png)
+  ![2](https://i.imgur.com/6gn07ga.png)
   
   ## GSE
   * Setting for `DVB-GSE` operation
