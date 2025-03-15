@@ -3,9 +3,6 @@
 
 This project was build out of curiosity and brute force will :)
 
-## If there is a problem 
-Please raise an [issue](https://github.com/Psynosaur/DATV-Red/issues/new/choose) and include a copy of `device.json` and `settings.json` from the settings directory in the project.
-
 # Motivation
 DATV transmissions normally have the following programs open:
  1. OBS(Presentation layer)
