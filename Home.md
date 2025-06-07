@@ -1,7 +1,33 @@
 # Welcome to the DATV-Red wiki!
 * The South African German army knife of all things DATV
+* This project was build out of curiosity and brute force will :)
 
-This project was build out of curiosity and brute force will :)
+# Prerequisite
+* Latest PlutoDVB2 [firmware](https://github.com/F5OEO/plutosdr-fw/releases)
+* Please see [flashing steps](https://github.com/Psynosaur/DATV-Red/wiki#flashing-steps)
+
+# Setup and use
+1. Download [latest release](https://github.com/Psynosaur/DATV-Red/releases) and extract to folder `DATV-Red`
+
+2. Open the `DATV-RED.exe` on windows or `./DATV-Start-Linux.sh` on Linux
+
+3. Fill in pluto IP and callsign when prompted
+
+   ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/00e838cb-3d4e-4fe0-b610-449a343060ef)![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/7192efc2-e02d-4e60-9332-be3d219206c0)
+
+   If you missed this prompt or cancelled, please click the setup button again.
+
+   ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/ecfb21b7-e148-4ab2-a497-0495d5fd14a7)
+
+   If all went well the mqtt parameters will be set and the pluto will restart, wait about 15s
+
+   ![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/37f20566-e88c-4b93-9b5a-59f16466f469)
+ 
+5. Please refer to the [Wiki](https://github.com/Psynosaur/DATV-Red/wiki) for more setup details
+
+6. You will see the default view, please toggle the radio buttons to enable and disable UI components to your liking.
+
+![image](https://github.com/Psynosaur/DATV-Red/assets/26934113/0a73d0de-1e29-4694-8d71-54c29df8c3aa)
 
 # Motivation
 DATV transmissions normally have the following programs open:
@@ -215,4 +241,7 @@ Host 192.168.1.111
 * `web/constel/constel_v3.html?pluto_url=192.168.1.111&call_sign=ZS1SCI`
   * somethings work better when built from scratch
 
-  ![Constellation v3](https://i.imgur.com/t5Or2b0l.png)
+# Thanks
+Batch files previously used in this project were from DL5OCD Michael and his [DATV-NotSoEasy project](https://groups.io/g/plutodvb/message/257)
+
+Node Red flows inspired by project from PE2JKO [from this post](https://www.pg540.org/wiki/index.php/RFE_for_PlutoDVB2)
